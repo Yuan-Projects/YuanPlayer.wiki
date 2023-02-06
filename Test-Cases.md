@@ -1,4 +1,4 @@
-Part 1. Constructor Options
+## Part 1. Constructor Options
 
 **`controls` Option**
 
