@@ -8,10 +8,16 @@ yuanplayer-core diagram
 
 - The shuffle playback can be turned on/off.
   - When the repeat mode is 'one', this option has no effect.
-  - When it is on, generate a new playlist based on the original one.
+  - When it is on
+    - Generate a new playlist based on the original one.
+    - Point the `index` to `0`.
     - When the next track is to be played, choose the next track in the new playlist.
     - When the previous track is to be played, choose the previous one in the new playlist.
-  - When it is off, remove the newly generated playlist(if any), and use the original playlist.
+  - When it is off
+    - remove the newly generated playlist(if any), and use the original playlist.
+    - Point the `index` to `0`.
+    - When the next track is to be played, choose the next track in the original playlist.
+    - When the previous track is to be played, choose the previous one in the original playlist.
 - Repeat mode: ['all', 'one', 'off']
   - When it is 'all', play the track in the playlist in order and repeat the playlist infinitely.
   - When it is 'one', repeat the current track when the playback finishes.
