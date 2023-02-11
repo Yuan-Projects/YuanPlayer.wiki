@@ -1,4 +1,4 @@
-yuanplayer-core diagram
+## yuanplayer-core diagram
 
 
 ![](https://lucid.app/publicSegments/view/9c0d4da4-8f77-4bca-86b7-ab29560d6a64/image.png)
