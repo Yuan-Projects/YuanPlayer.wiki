@@ -23,5 +23,14 @@
   - When it is 'all', play the track in the playlist in order and repeat the playlist infinitely.
   - When it is 'one', repeat the current track when the playback finishes.
   - When it is 'off', the playback stops at the end of the playlist.
-- 
+- When remove an item from the list
+  - The original list and the newly created list (if any) should remove this item from them.
+  - If this item is the current one (is playing or to be played)
+    - Stop the playback first
+    - If no one item left in the lists, reset the player object
+    - If there are items left, try to move onto the next one in the list, if it's the last one, use the previous one.
+  - If this item is not the current one
+    - if the index of the item to be removed is less than current index, decrease current index by `1`
+    - otherwise, do nothing
+
 
