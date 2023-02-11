@@ -6,6 +6,7 @@ yuanplayer-core diagram
 
 **Features**
 
-- All the tracks in the playlist should be displayed.
-- The list can be shuffled.
+- The shuffle mode can be turned on/off.
+- 
+- 
 
