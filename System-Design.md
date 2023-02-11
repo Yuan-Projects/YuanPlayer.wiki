@@ -13,8 +13,8 @@ yuanplayer-core diagram
     - When the previous track is to be played, choose the previous one in the new playlist.
   - When it is off, remove the newly generated playlist(if any), and use the original playlist.
 - Repeat mode: ['all', 'one', 'off']
-  - When it is 'all', play the track in the playlist in order and play the first track in the list again.
-  - When it is 'one', repeat the current track.
+  - When it is 'all', play the track in the playlist in order and repeat the playlist infinitely.
+  - When it is 'one', repeat the current track when the playback finishes.
   - When it is 'off', the playback stops at the end of the playlist.
 - 
 
