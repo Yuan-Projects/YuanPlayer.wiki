@@ -19,7 +19,7 @@
     - Point the `index` to `0`.
     - When the next track is to be played, choose the next track in the original playlist.
     - When the previous track is to be played, choose the previous one in the original playlist.
-- Repeat mode: ['all', 'one', 'off']
+- Repeat mode: `['all', 'one', 'off']`
   - When it is 'all', play the track in the playlist in order and repeat the playlist infinitely.
   - When it is 'one', repeat the current track when the playback finishes.
   - When it is 'off', the playback stops at the end of the playlist.
