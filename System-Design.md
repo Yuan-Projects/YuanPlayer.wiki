@@ -7,7 +7,7 @@
 
 **Features**
 
-- A developer can choose which type of controls to use for the player. Defaults to our custom UI, but allows to switch to the built-in controls provided by the browsers.
+- 'nativeControls' - A developer can choose which type of controls to use for the player. Defaults to our custom UI, but allows to switch to the built-in controls provided by the browsers.
 
 ## The Playlist
 
