@@ -73,6 +73,22 @@ const bmplayer = new BMPlayer({
 
 ## API
 
+- `play()`: play audio
+- `pause()`: pause audio 
+- `stop()`:
+- `mute()`:
+- `unmute()`:
+- `volume()`:
+- `setMedia()`:
+- `clearMedia()`:
+- `shuffle()`:
+- `setPlaylist()`:
+- `add()`:
+- `select()`:
+- `remove()`:
+- `next()`:
+- `previous()`:
+
 ## Events
 
 ## LRC
