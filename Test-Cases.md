@@ -21,3 +21,4 @@ Case x. Set playlist async
 2. Call the `setPlaylist()` method
 3. Make sure the playlist is rendered correctly.
 4. Make sure the lyric of current track is displayed correctly (if any).
+5. Click the play button, the first track in the list should be played.
