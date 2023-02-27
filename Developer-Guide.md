@@ -142,3 +142,26 @@ Player events
 
 ## Playlist
 
+YuanPlayer will show a playlist when it has more than one audio.
+
+```javascript
+const bmplayer = new BMPlayer({
+  container: document.querySelector('#blueMondayPlayerContainer1')
+  media: [
+    {
+      title: 'name1',
+      artist: 'artist1',
+      src: 'url1.mp3',
+      poster: 'cover1.jpg',
+      lrc: 'lrc 1',
+    },
+    {
+      title: 'name2',
+      artist: 'artist2',
+      src: 'url2.mp3',
+      poster: 'cover2.jpg',
+      lrc: 'lrc 2',
+    },
+  ]
+});
+```
