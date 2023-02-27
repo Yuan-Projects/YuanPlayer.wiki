@@ -15,7 +15,7 @@ Case 1. Play/Pause icon
 * The pause button should display when the audio is playing
 
 
-Case x. Set playlist async
+Case x. Set playlist after initialization
 
 1. Initialize the player with an empty playlist
 2. Call the `setPlaylist()` method
