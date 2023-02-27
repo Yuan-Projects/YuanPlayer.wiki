@@ -17,7 +17,17 @@ There are a few theme available:
 
 There are several ways to use YuanPlayer in your projects.
 
-- Use NPM: `npm install `
+### Use NPM
+
+```
+npm install yuanplayer-core --save
+```
+
+Then choose a theme for the player, such as `yuanplayer-theme-bluemonday`:
+
+```
+npm install yuanplayer-theme-bluemonday --save
+```
 
 ## Quick Start
 
