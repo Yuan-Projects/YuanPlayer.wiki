@@ -91,6 +91,53 @@ const bmplayer = new BMPlayer({
 
 ## Events
 
+```javascript
+player.on('ended', function () {
+  console.log('player ended');
+}
+```
+
+Audio events
+
+- abort
+- canplay
+- canplaythrough
+- durationchange
+- emptied
+- ended
+- loadeddata
+- loadedmetadata
+- loadstart
+- pause
+- play
+- playing
+- progress
+- ratechange
+- seeked
+- seeking
+- suspend
+- timeupdate
+- volumechange
+- waiting
+- error
+- stalled
+
+Player events
+
+- setmedia
+- stop
+- loopchanged
+- clearmedia
+- destroy
+- lyricfetched
+- timeupdated
+- reset
+- shuffledchanged
+- add
+- select
+- remove
+- modechange
+
 ## LRC
 
 ## Playlist
