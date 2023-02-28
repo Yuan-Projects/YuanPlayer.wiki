@@ -63,6 +63,7 @@ const bmplayer = new BMPlayer({
 | Name  | Default  |  Description  |
 |---|---|---|
 | container  | -  | player container  |
+| loop | 'off' | player loop play, values: 'off', 'one', 'all' |
 | media  | -  | audio info, should be an object or object array  |
 | media.title  | -  | media name  |
 | media.artist  | -  | media artist  |
