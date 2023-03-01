@@ -79,10 +79,10 @@ const bmplayer = new BMPlayer({
 - `stop()`: This method is used to stop the media and reset the play-head to the start of the media.
 - `mute()`: This method mutes the media's sounds.
 - `unmute()`: This method unmutes the media's sounds.
-- `volume()`: This method is used to control the volume of the media being played.
-- `setMedia()`: This method is used to define the media to play.
+- `volume(ratio: number)`: This method is used to control the volume of the media being played.
+- `setMedia(media: object)`: This method is used to define the media to play.
 - `clearMedia()`: This method is used to clear the media and stop playback.
-- `pauseOthers`: Pauses all instances except the instance that invoked the command.
+- `pauseOthers()`: Pauses all instances except the instance that invoked the command.
 - `shuffle(shuffled?: undefined | boolean)`: Shuffle the playlist. Toggles shuffled setting if no param is given. True always shuffles the playlist. False will un-shuffle if it was shuffled.
 - `setPlaylist(playlist:Array)`: Change the playlist.
 - `add(media:Object)`: Add a media item to the end of the playlist. 
