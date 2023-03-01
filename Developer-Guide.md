@@ -83,13 +83,14 @@ const bmplayer = new BMPlayer({
 - `setMedia()`: This method is used to define the media to play.
 - `clearMedia()`: This method is used to clear the media and stop playback.
 - `pauseOthers`: Pauses all instances except the instance that invoked the command.
-- `shuffle()`: 
-- `setPlaylist()`:
-- `add()`:
-- `select()`:
-- `remove()`:
-- `next()`:
-- `previous()`:
+- `shuffle(shuffled?: undefined | boolean)`: Shuffle the playlist. Toggles shuffled setting if no param is given. True always shuffles the playlist. False will un-shuffle if it was shuffled.
+- `setPlaylist(playlist:Array)`: Change the playlist.
+- `add(media:Object)`: Add a media item to the end of the playlist. 
+- `select(index: number)`: Selects the item in the playlist. A positive index selects items from the start of the playlist while a negative index selects items from the end.
+- `remove(index?: number)`: Removes the item from the playlist. Removes all items if no param is given. A positive index removes items from the start of the playlist while a negative index removes items from the end.
+- `next()`: Move to and play the next item in the playlist. 
+- `previous()`: Move to and play the previous item in the playlist.
+- `playAtIndex(index?: number)`: Plays the item in the playlist. Plays the current item if no param is given. A positive index plays items from the start of the playlist while a negative index plays items from the end.
 
 ## Events
 
