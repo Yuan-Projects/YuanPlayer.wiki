@@ -168,3 +168,20 @@ const bmplayer = new BMPlayer({
   ]
 });
 ```
+
+## Compatibility
+
+### PC Browsers
+
+Compatibility verified with:
+
+- Microsoft Edge 110 (Windows)
+- Firefox 110 (Windows)
+- Opera 96 (Windows)
+- Internet Explorer 11(Windows)
+
+### Mobile Browsers
+
+- Mobile Safari
+- Mobile Chrome
+- Android default browser
