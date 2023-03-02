@@ -187,3 +187,5 @@ Compatibility verified with:
 - Android default browser
 
 ## Known Issues
+
+* Volume is not settable on some mobile devices due to browser vendor policy.
