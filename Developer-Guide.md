@@ -185,3 +185,5 @@ Compatibility verified with:
 - Mobile Safari
 - Mobile Chrome
 - Android default browser
+
+## Known Issues
