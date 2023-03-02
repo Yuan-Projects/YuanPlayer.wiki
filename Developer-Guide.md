@@ -12,7 +12,6 @@ There are a few themes available:
 
 - [yuanplayer-theme-bluemonday](https://www.npmjs.com/package/yuanplayer-theme-bluemonday)
 - [yuanplayer-theme-pinkflag](https://www.npmjs.com/package/yuanplayer-theme-pinkflag)
-- [yuanplayer-theme-yuan](https://www.npmjs.com/package/yuanplayer-theme-yuan)
 
 ## Installation
 
