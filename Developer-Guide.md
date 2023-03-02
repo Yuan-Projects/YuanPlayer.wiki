@@ -8,10 +8,11 @@ To make it flexible for extension, the architecture was designed as following:
 
 If you just want to use the basic player without the GUI, you can only include the core into your projects. However, in most cases you might also want to use a theme so you can save precious time.
 
-There are a few theme available:
+There are a few themes available:
 
-- [yuanplayer-theme-yuan](https://www.npmjs.com/package/yuanplayer-theme-yuan)
 - [yuanplayer-theme-bluemonday](https://www.npmjs.com/package/yuanplayer-theme-bluemonday)
+- [yuanplayer-theme-pinkflag](https://www.npmjs.com/package/yuanplayer-theme-pinkflag)
+- [yuanplayer-theme-yuan](https://www.npmjs.com/package/yuanplayer-theme-yuan)
 
 ## Installation
 
