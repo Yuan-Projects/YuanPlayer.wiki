@@ -33,8 +33,8 @@ npm install yuanplayer-theme-bluemonday --save
 ### Use CDN
 
 ```html
-<script src='https://cdn.jsdelivr.net/npm/yuanplayer-core@0.0.1-alpha-1/+esm'></script>
-<script src='https://cdn.jsdelivr.net/npm/yuanplayer-theme-bluemonday@0.0.1-alpha-1/+esm'></script>
+<script src="https://cdn.jsdelivr.net/npm/yuanplayer-core@0.0.1-beta-1/lib/umd/YuanPlayer.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/yuanplayer-theme-bluemonday@0.0.1-beta-1/lib/umd/YuanPlayerThemeBlueMonday.min.js"></script>
 ```
 
 ## Quick Start
