@@ -169,6 +169,29 @@ const bmplayer = new BMPlayer({
 });
 ```
 
+## MSE support
+
+### HLS
+
+It requires the library [hls.js](https://github.com/video-dev/hls.js) and it should be loaded before YuanPlayer.
+
+```html
+<div id="radioContainer1"></div>
+<script src="hls.min.js"></script>
+<script src="/path/to/umd/YuanPlayer.js"></script>
+<script src="/path/to/umd/YuanPlayerThemeBlueMonday.js"></script>
+```
+
+```javascript
+window.radioPlayer = new PFPlayer({
+  media: {
+    src: 'https://shoutcast.hubu.fm:443',
+    title: 'Hubu.FM SHOUTcast'
+  },
+  container: document.querySelector('#radioContainer1')
+});
+```
+
 ## Compatibility
 
 ### PC Browsers
