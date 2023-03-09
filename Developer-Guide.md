@@ -209,6 +209,8 @@ Compatibility verified with:
 - Mobile Safari
 - Mobile Chrome (48 on Android 4.2; )
 - Android default browser (Android 4.2)
+- Others
+  - ColorOS V3.0 default browser (Android 5.1)
 
 ## Known Issues
 
