@@ -195,7 +195,7 @@ const radioPlayer = new PFPlayer({
 
 ## Compatibility
 
-### PC Browsers
+### Desktop Browsers
 
 Compatibility verified with:
 
