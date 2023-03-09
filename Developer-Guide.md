@@ -206,7 +206,7 @@ Compatibility verified with:
 
 ### Mobile Browsers
 
-- Mobile Safari
+- Mobile Safari (v7.1 on iPhone 4)
 - Mobile Chrome (v48 on Android 4.2; v106 on Android 11)
 - Android default browser (Android 4.2)
 - Others
