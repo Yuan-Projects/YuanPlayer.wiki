@@ -199,18 +199,19 @@ const radioPlayer = new PFPlayer({
 
 Compatibility verified with:
 
-- Microsoft Edge 110 (Windows)
-- Firefox 110 (Windows)
-- Opera 96 (Windows)
-- Internet Explorer 11(Windows)
+- Microsoft Edge 110
+- Firefox 110
+- Opera 96
+- Internet Explorer 11
 
 ### Mobile Browsers
 
-- Mobile Safari (v7.1 on iPhone 4)
-- Mobile Chrome (v48 on Android 4.2; v106 on Android 11)
-- Android default browser (Android 4.2)
+- Mobile Safari (7.1; 12.1)
+- Mobile Chrome (48; 106)
+- Android browser (4.2)
 - Others
   - ColorOS V3.0 default browser (Android 5.1)
+  - IE Mobile 11
 
 ## Known Issues
 
