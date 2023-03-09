@@ -207,7 +207,7 @@ Compatibility verified with:
 ### Mobile Browsers
 
 - Mobile Safari
-- Mobile Chrome (48 on Android 4.2; )
+- Mobile Chrome (v48 on Android 4.2; v106 on Android 11)
 - Android default browser (Android 4.2)
 - Others
   - ColorOS V3.0 default browser (Android 5.1)
