@@ -1,4 +1,20 @@
 1. Functionality
+    * Play
+    * Pause
+    * Stop
+    * Seek bar
+    * Volume
+    * current time
+    * duration
+    * Repeat
+    * Previous
+    * Next
+    * Lyric Panel (if any)
+    * Playlist(if any)
+        * Click to play
+        * Remove
+        * Shuffle
+        * Loop
 2. Performance
 3. Compatibility
     * iOS 16.3
