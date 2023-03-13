@@ -1,6 +1,17 @@
 1. Functionality
 2. Performance
 3. Compatibility
+  * iOS 16.3
+  * iOS 7.1
+  * Android 11
+  * Android 4.2
+  * Windows Phone 8.1
+  * Microsoft Edge latest
+  * Google Chrome latest
+  * Safari latest
+  * Mozilla Firefox latest
+  * Internet Explorer 11
+  * Opera latest
 4. Security
 5. Usability
 6. Documentation
