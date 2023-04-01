@@ -10,6 +10,8 @@
     * Previous
     * Next
     * Lyric Panel (if any)
+    * CC
+    * Fullscreen
     * Playlist(if any)
         * Click to play
         * Remove
