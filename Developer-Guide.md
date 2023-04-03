@@ -186,8 +186,8 @@ It requires the library [hls.js](https://github.com/video-dev/hls.js) and it sho
 const PFPlayer = YuanPlayer.use(YuanPlayerThemePinkFlag);
 const radioPlayer = new PFPlayer({
   media: {
-    src: 'https://shoutcast.hubu.fm:443',
-    title: 'Hubu.FM SHOUTcast'
+    src: 'https://live.cgtn.com/1000/prog_index.m3u8',
+    title: 'CGTV English HLS'
   },
   container: document.querySelector('#radioContainer1')
 });
